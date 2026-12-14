@@ -8,7 +8,7 @@
 </p>*/
  -->
 <p align="center">
-  <img src="assets/stats.svg?v=58e464ad" alt="GitHub activity: contributions, streaks and languages over the last year" width="100%">
+  <img src="assets/stats.svg?v=862f6d34" alt="GitHub activity: contributions, streaks and languages over the last year" width="100%">
 </p>
 
 <p align="center">
