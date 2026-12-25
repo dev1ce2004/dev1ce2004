@@ -8,12 +8,12 @@
 </p>*/
  -->
 <p align="center">
-  <img src="assets/stats.svg?v=90a77865" alt="GitHub activity: contributions, streaks and languages over the last year" width="100%">
+  <img src="assets/stats.svg?v=464e390e" alt="GitHub activity: contributions, streaks and languages over the last year" width="100%">
 </p>
 
 <p align="center">
   <a href="https://music.youtube.com/playlist?list=PLiWZPK0CLhRHQuAbRyUZhf0jjJZUrZ5Td">
-    <img src="assets/now-playing.svg?v=4a4051ce" alt="Top five tracks from Tin's YouTube Music playlist" width="100%">
+    <img src="assets/now-playing.svg?v=cf297ebe" alt="Top five tracks from Tin's YouTube Music playlist" width="100%">
   </a>
 </p>
 
